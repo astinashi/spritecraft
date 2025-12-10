@@ -1,0 +1,5 @@
+{
+  "name": "SpriteCraft 图片调整工具",
+  "description": "专为游戏开发者设计的工具，用于裁剪、调整大小和缩放角色立绘及资源。支持 PNG/JPG 输入，强制输出 PNG 格式。",
+  "requestFramePermissions": []
+}
